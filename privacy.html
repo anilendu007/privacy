@@ -1,126 +1,290 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Dhwani-Code</title>
-<meta name="description" content="What the Dhwani-Code Chrome extension stores on your device, what it sends to its server and AI provider, and your controls.">
-<style>
-  :root { --ink: #1a2244; --muted: #56608a; --line: #d5dbec; --bg: #ffffff; --soft: #f1f4fb; --accent: #2563eb; }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink: #e6e9f5; --muted: #9aa4c7; --line: #2a3354; --bg: #0f1526; --soft: #161e36; --accent: #7aa2ff; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.25rem; }
-  h2 { font-size: 1.2rem; line-height: 1.3; margin: 2.25rem 0 0.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
-  p, ul { margin: 0.6rem 0; }
-  ul { padding-left: 1.3rem; }
-  li { margin: 0.3rem 0; }
-  a { color: var(--accent); }
-  code { font: 0.9em ui-monospace, "SF Mono", Menlo, Consolas, monospace; background: var(--soft); padding: 0.1em 0.35em; border-radius: 3px; }
-  .meta { color: var(--muted); margin: 0 0 1.5rem; }
-  .summary { background: var(--soft); border-left: 4px solid var(--accent); padding: 0.9rem 1.1rem; margin: 1.5rem 0; }
-  .summary p { margin: 0.4rem 0; }
-  dt { font-weight: 600; margin-top: 0.7rem; }
-  dd { margin: 0.1rem 0 0 0; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Dhwani-Code</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --card: #f9fafb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --fg: #e2e8f0;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --card: #1e293b;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    h1 {
+      margin-bottom: 4px;
+      font-size: 2rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin-top: 0;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+    .summary {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+    }
+    h2 {
+      margin-top: 32px;
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--card);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
 </head>
 <body>
-<main>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Dhwani-Code Chrome extension · Last updated: December 27, 2026</p>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Dhwani-Code Chrome extension &middot; Last updated: December 27, 2026</p>
 
-  <p>Dhwani-Code is a Chrome extension for coding hints, debugging and study notes. This policy explains what the extension keeps on your device, what it sends to our server and to an AI provider, and what you can control.</p>
+    <p>
+      Dhwani-Code is a Chrome extension for coding hints, debugging and study notes. This policy
+      explains what the extension keeps on your device, what it sends to our server and to AI/voice
+      providers, and what you can control.
+    </p>
 
-  <div class="summary">
-    <p><strong>The short version.</strong></p>
-    <p>Your notes and history stay in your browser. When you ask a question, the text you typed, selected or grabbed is sent to our server and on to an AI model provider to produce an answer. We do not sell your data, show ads, or use analytics or advertising trackers.</p>
-  </div>
+    <div class="summary">
+      <strong>The short version.</strong><br />
+      Your notes and history stay in your browser. When you ask a question, the text you typed,
+      selected or grabbed—or the audio you record with the Speak button—is sent to our server and
+      on to our AI/voice providers to produce a transcript or answer. We do not sell your data,
+      show ads, or use analytics or advertising trackers.
+    </div>
 
-  <h2>1. What stays on your device</h2>
-  <p>These items are saved in your browser’s extension storage (<code>chrome.storage.local</code>) and are not uploaded to a cloud notes service:</p>
-  <ul>
-    <li>Your saved notes and your recent scan history</li>
-    <li>Your settings, such as the selected mode</li>
-    <li>An anonymous installation ID, generated when you install the extension</li>
-    <li>Your Dodo Payments license key, if you activated Premium</li>
-    <li>Your own Groq API key, if you chose to add one (“bring your own key”)</li>
-  </ul>
-  <p>Extension storage is not encrypted. Anyone who can open your browser profile on your computer could read these items, so do not use bring-your-own-key on a shared computer, and prefer a key that you can restrict or delete at any time.</p>
+    <h2>1. What stays on your device</h2>
+    <p>
+      These items are saved in your browser’s extension storage (<code>chrome.storage.local</code>)
+      and are not uploaded to a cloud notes service:
+    </p>
+    <ul>
+      <li>Your saved notes and your recent scan history</li>
+      <li>Your settings, such as the selected mode</li>
+      <li>An anonymous installation ID, generated when you install the extension</li>
+      <li>Your Dodo Payments license key, if you activated Premium</li>
+      <li>Your own Groq API key, if you chose to add one (“bring your own key”)</li>
+    </ul>
+    <p>
+      Extension storage is not encrypted. Anyone who can open your browser profile on your computer
+      could read these items, so do not use bring-your-own-key on a shared computer, and prefer a
+      key that you can restrict or delete at any time.
+    </p>
 
-  <h2>2. What is sent when you use the extension</h2>
-  <p>Nothing is sent until you act. When you click <em>Ask</em>, use the right-click menu item, or click <em>Grab Page</em>, the extension sends our server:</p>
-  <ul>
-    <li>the text you typed or selected, or the text grabbed from the current tab;</li>
-    <li>the mode you chose (CF Hint, Debug or Explain);</li>
-    <li>your installation ID, so we can apply your daily limit;</li>
-    <li>your license key, if you have one, so we can check Premium.</li>
-  </ul>
-  <p><em>Grab Page</em> reads only the tab you are on, and only at the moment you click it. The extension does not read pages in the background. <em>Accept &amp; Insert</em> places text in the editor on your page only when you click it, and never submits or runs anything for you.</p>
-  <p>If you use your own Groq key, it is sent with that request so our server can pass it to Groq for that one call. We do not store it or write it to our logs.</p>
+    <h2>2. What is sent when you use the extension</h2>
+    <p>
+      Nothing is sent until you act. When you click <strong>Ask</strong>, use the right-click menu
+      item, or click <strong>Grab Page</strong>, the extension sends our server:
+    </p>
+    <ul>
+      <li>the text you typed or selected, or the text grabbed from the current tab;</li>
+      <li>the mode you chose (DSA & CP, Debug or Explain);</li>
+      <li>your installation ID, so we can apply your daily limit;</li>
+      <li>your license key, if you have one, so we can check Premium.</li>
+    </ul>
+    <p>
+      When you click <strong>Speak</strong>, audio recorded from your microphone is sent to our
+      server and forwarded to our speech-to-text provider solely to transcribe your question into
+      text inside the extension. We do not store your audio recordings on our server.
+    </p>
+    <p>
+      <strong>Grab Page</strong> reads only the tab you are on, and only at the moment you click
+      it. The extension does not read pages or access your microphone in the background.
+      <strong>Accept &amp; Insert</strong> places text in the editor on your page only when you
+      click it, and never submits or runs anything for you.
+    </p>
+    <p>
+      If you use your own Groq key, it is sent with that request so our server can pass it to Groq
+      for that one call. We do not store it or write it to our logs.
+    </p>
 
-  <h2>3. AI provider</h2>
-  <p>Our server forwards your request text to Groq, which runs the <code>openai/gpt-oss-120b</code> model, to generate the answer. If you use your own key, the request is made under your Groq account. Groq handles that data under its own terms and privacy policy (see groq.com), and we do not control how it does so.</p>
-  <p>Please do not submit passwords, API keys, personal data, or confidential or proprietary code. AI answers can be wrong, so check them before you rely on them.</p>
+    <h2>3. AI and voice providers</h2>
+    <ul>
+      <li>
+        <strong>Groq:</strong> Our server forwards your request text to Groq, which runs the
+        <code>openai/gpt-oss-120b</code> model, to generate the answer. If you use your own key,
+        the request is made under your Groq account. Groq handles that data under its own terms and
+        privacy policy (see <a href="https://groq.com" target="_blank" rel="noopener noreferrer">groq.com</a>),
+        and we do not control how it does so.
+      </li>
+      <li>
+        <strong>Gnani AI (Prisma):</strong> When you use the <strong>Speak</strong> button, your
+        recorded audio is forwarded to Gnani AI’s Prisma speech-to-text service to transcribe your
+        question. Gnani AI processes that audio under its own terms and privacy policy, and we do
+        not control how it does so.
+      </li>
+    </ul>
+    <p>
+      Please do not submit or speak passwords, API keys, personal data, or confidential or
+      proprietary code. AI answers and transcriptions can be wrong, so check them before you rely on
+      them.
+    </p>
 
-  <h2>4. What our server stores</h2>
-  <ul>
-    <li><strong>Usage records:</strong> your installation ID and how many requests you made each day, to enforce free and Premium limits. We keep this while your installation is active and delete or anonymise it after 12 months without use.</li>
-    <li><strong>License records:</strong> your license key, the installation ID it is linked to, and whether it is active.</li>
-    <li><strong>Answer cache:</strong> to save cost, we may store a hash of a question together with the generated answer for up to 30 days, so identical questions can reuse it. The cache is not linked to your installation ID.</li>
-    <li><strong>Server logs:</strong> our hosting provider records technical details such as IP address, time, endpoint and status code. We use them for security, debugging and abuse prevention, and they are kept for a limited period set by the provider.</li>
-  </ul>
-  <p>We do not store your notes or your scan history on our server, and we do not use your text to train our own models.</p>
+    <h2>4. What our server stores</h2>
+    <ul>
+      <li>
+        <strong>Usage records:</strong> your installation ID and how many requests you made each
+        day, to enforce free and Premium limits. We keep this while your installation is active and
+        delete or anonymise it after 12 months without use.
+      </li>
+      <li>
+        <strong>License records:</strong> your license key, the installation ID it is linked to,
+        and whether it is active.
+      </li>
+      <li>
+        <strong>Answer cache:</strong> to save cost, we may store a hash of a question together
+        with the generated answer for up to 30 days, so identical questions can reuse it. The cache
+        is not linked to your installation ID.
+      </li>
+      <li>
+        <strong>Server logs:</strong> our hosting provider records technical details such as IP
+        address, time, endpoint and status code. We use them for security, debugging and abuse
+        prevention, and they are kept for a limited period set by the provider.
+      </li>
+    </ul>
+    <p>
+      We do not store your notes, your scan history, or your voice recordings on our server, and we
+      do not use your text to train our own models.
+    </p>
 
-  <h2>5. Payments and licenses</h2>
-  <p>Paid plans are sold and processed by Dodo Payments, which acts as the merchant of record. We never see your card details. Dodo may share with us information such as your email address and license status, which we use only to validate your license, give support, and handle refunds, cancellations and chargebacks. Your license key and installation ID may be checked with Dodo Payments for this purpose.</p>
+    <h2>5. Payments and licenses</h2>
+    <p>
+      Paid plans are sold and processed by Dodo Payments, which acts as the merchant of record. We
+      never see your card details. Dodo may share with us information such as your email address
+      and license status, which we use only to validate your license, give support, and handle
+      refunds, cancellations and chargebacks. Your license key and installation ID may be checked
+      with Dodo Payments for this purpose.
+    </p>
 
-  <h2>6. What we do not do</h2>
-  <ul>
-    <li>We do not sell or rent your personal data.</li>
-    <li>We do not show advertising.</li>
-    <li>We do not use analytics or advertising trackers anywhere in the extension.</li>
-  </ul>
+    <h2>6. What we do not do</h2>
+    <ul>
+      <li>We do not sell or rent your personal data.</li>
+      <li>We do not show advertising.</li>
+      <li>We do not use analytics or advertising trackers anywhere in the extension.</li>
+    </ul>
 
-  <h2>7. Browser permissions and why</h2>
-  <dl>
-    <dt><code>storage</code></dt>
-    <dd>Saves your notes, history, settings, installation ID, license key and optional API key on your device.</dd>
-    <dt><code>activeTab</code></dt>
-    <dd>Lets the extension read or write the current tab, only after you click it.</dd>
-    <dt><code>scripting</code></dt>
-    <dd>Runs the small scripts that grab selected page text and insert an answer into an editor when you ask it to.</dd>
-    <dt><code>contextMenus</code></dt>
-    <dd>Adds the right-click menu item for asking about selected text.</dd>
-    <dt>Access to our API address</dt>
-    <dd>Lets the extension send your requests to our server.</dd>
-  </dl>
+    <h2>7. Browser permissions and why</h2>
+    <ul>
+      <li>
+        <strong>storage:</strong> Saves your notes, history, settings, installation ID, license key
+        and optional API key on your device.
+      </li>
+      <li>
+        <strong>activeTab:</strong> Lets the extension read or write the current tab, only after
+        you click it.
+      </li>
+      <li>
+        <strong>scripting:</strong> Runs the small scripts that grab selected page text and insert
+        an answer into an editor when you ask it to.
+      </li>
+      <li>
+        <strong>contextMenus:</strong> Adds the right-click menu item for asking about selected
+        text.
+      </li>
+      <li>
+        <strong>clipboardWrite:</strong> Copies answers or code snippets to your clipboard when you
+        click Copy, or when inline insertion isn’t supported by the page’s editor.
+      </li>
+      <li>
+        <strong>Access to our API address:</strong> Lets the extension send your requests and voice
+        transcriptions to our server.
+      </li>
+    </ul>
 
-  <h2>8. Where data is processed</h2>
-  <p>Our server is hosted on Render, and Groq runs its own infrastructure. Both may be located outside India, so your request text may be processed in other countries.</p>
+    <h2>8. Where data is processed</h2>
+    <p>
+      Our server is hosted on Render, and Groq and Gnani AI run their own infrastructure. Some or
+      all of these services may be located outside India, so your request text and voice audio may
+      be processed in other countries.
+    </p>
 
-  <h2>9. Your choices and rights</h2>
-  <ul>
-    <li>In Settings you can delete notes, clear history, sign out of your license, and remove your own API key.</li>
-    <li>Uninstalling the extension removes everything stored on your device.</li>
-    <li>You can ask us to delete the server-side records linked to your installation (usage and license records). Email us from the address you used to buy, or include the installation ID shown in Settings, and we will respond within 30 days. Because cached answers are not linked to you, we cannot look them up individually; they expire on their own.</li>
-    <li>You can also ask for a copy of the data we hold about your installation, or ask us to correct it.</li>
-  </ul>
+    <h2>9. Your choices and rights</h2>
+    <ul>
+      <li>
+        In Settings you can delete notes, clear history, sign out of your license, and remove your
+        own API key.
+      </li>
+      <li>Uninstalling the extension removes everything stored on your device.</li>
+      <li>
+        You can ask us to delete the server-side records linked to your installation (usage and
+        license records). Email us from the address you used to buy, or include the installation ID
+        shown in Settings, and we will respond within 30 days. Because cached answers are not
+        linked to you, we cannot look them up individually; they expire on their own.
+      </li>
+      <li>
+        You can also ask for a copy of the data we hold about your installation, or ask us to
+        correct it.
+      </li>
+    </ul>
 
-  <h2>10. Security</h2>
-  <p>Requests between the extension and our server use HTTPS. No system is completely secure, and we cannot guarantee absolute security.</p>
+    <h2>10. Security</h2>
+    <p>
+      Requests between the extension and our server use HTTPS. No system is completely secure, and
+      we cannot guarantee absolute security.
+    </p>
 
-  <h2>11. Age</h2>
-  <p>Dhwani-Code is intended for people keen to learn and grow. It is also for children and we do not knowingly collect personal data from them.</p>
+    <h2>11. Audience</h2>
+    <p>
+      Dhwani-Code is intended for anyone keen to learn, code, and grow. We do not collect personal
+      data beyond what is described in this policy.
+    </p>
 
-  <h2>12. Changes to this policy</h2>
-  <p>We will update the date at the top when this policy changes. If a change affects what we collect or how we use it, we will say so inside the extension before it takes effect.</p>
+    <h2>12. Changes to this policy</h2>
+    <p>
+      We will update the date at the top when this policy changes. If a change affects what we
+      collect or how we use it, we will say so inside the extension before it takes effect.
+    </p>
 
-  <h2>13. Contact and grievances</h2>
-  <p>Questions, requests and complaints about privacy: <a href="mailto:anilendu007@gmail.com">anilendu007@gmail.com</a>. We will acknowledge a message within 7 days.</p>
-</main>
+    <h2>13. Contact and grievances</h2>
+    <p>
+      Questions, requests and complaints about privacy:
+      <a href="mailto:anilendu007@gmail.com">anilendu007@gmail.com</a>. We will acknowledge a
+      message within 7 days.
+    </p>
+  </main>
 </body>
 </html>
